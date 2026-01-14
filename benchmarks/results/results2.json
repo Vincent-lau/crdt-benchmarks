@@ -1,0 +1,985 @@
+{
+  "6000": {
+    "Version": {
+      "yjs": "13.6.11",
+      "ywasm": "0.17.4",
+      "loro": "0.10.1",
+      "diamond-types": "1.0.2",
+      "automerge3": "3.2.1",
+      "automerge": "2.2.9"
+    },
+    "Bundle size": {
+      "automerge": "1940019 bytes",
+      "yjs": "69124 bytes",
+      "ywasm": "954634 bytes",
+      "loro": "1043345 bytes",
+      "diamond-types": "268316 bytes",
+      "automerge3": "2719678 bytes"
+    },
+    "Bundle size (gzipped)": {
+      "automerge": "662482 bytes",
+      "yjs": "20100 bytes",
+      "ywasm": "286710 bytes",
+      "loro": "396467 bytes",
+      "diamond-types": "107314 bytes",
+      "automerge3": "906902 bytes"
+    },
+    "[B1.1] Append N characters (time)": {
+      "yjs": "305 ms",
+      "ywasm": "172 ms",
+      "loro": "192 ms",
+      "automerge": "424 ms",
+      "diamond-types": "120 ms",
+      "automerge3": "7128 ms"
+    },
+    "[B1.1] Append N characters (avgUpdateSize)": {
+      "yjs": "27 bytes",
+      "ywasm": "27 bytes",
+      "loro": "109 bytes",
+      "automerge": "125 bytes",
+      "diamond-types": "69 bytes",
+      "automerge3": "125 bytes"
+    },
+    "[B1.1] Append N characters (encodeTime)": {
+      "yjs": "1 ms",
+      "ywasm": "0 ms",
+      "loro": "1 ms",
+      "automerge": "14 ms",
+      "diamond-types": "0 ms",
+      "automerge3": "2 ms"
+    },
+    "[B1.1] Append N characters (docSize)": {
+      "yjs": "6031 bytes",
+      "ywasm": "6031 bytes",
+      "loro": "6162 bytes",
+      "automerge": "3998 bytes",
+      "diamond-types": "6094 bytes",
+      "automerge3": "4003 bytes"
+    },
+    "[B1.1] Append N characters (memUsed)": {
+      "yjs": "0 B",
+      "ywasm": "0 B",
+      "loro": "0 B",
+      "automerge": "0 B",
+      "diamond-types": "0 B",
+      "automerge3": "1.1 MB"
+    },
+    "[B1.1] Append N characters (parseTime)": {
+      "yjs": "1 ms",
+      "ywasm": "33 ms",
+      "loro": "33 ms",
+      "automerge": "45 ms",
+      "diamond-types": "35 ms",
+      "automerge3": "31 ms"
+    },
+    "[B1.2] Insert string of length N (time)": {
+      "yjs": "0 ms",
+      "ywasm": "0 ms",
+      "loro": "0 ms",
+      "automerge": "32 ms",
+      "automerge3": "15 ms"
+    },
+    "[B1.2] Insert string of length N (avgUpdateSize)": {
+      "yjs": "6031 bytes",
+      "ywasm": "6031 bytes",
+      "loro": "6107 bytes",
+      "automerge": "6209 bytes",
+      "automerge3": "6209 bytes"
+    },
+    "[B1.2] Insert string of length N (encodeTime)": {
+      "yjs": "0 ms",
+      "ywasm": "0 ms",
+      "loro": "0 ms",
+      "automerge": "3 ms",
+      "automerge3": "0 ms"
+    },
+    "[B1.2] Insert string of length N (docSize)": {
+      "yjs": "6031 bytes",
+      "ywasm": "6031 bytes",
+      "loro": "6117 bytes",
+      "automerge": "3979 bytes",
+      "automerge3": "3979 bytes"
+    },
+    "[B1.2] Insert string of length N (memUsed)": {
+      "yjs": "0 B",
+      "ywasm": "0 B",
+      "loro": "24.2 kB",
+      "automerge": "2.4 MB",
+      "automerge3": "0 B"
+    },
+    "[B1.2] Insert string of length N (parseTime)": {
+      "yjs": "0 ms",
+      "ywasm": "56 ms",
+      "loro": "53 ms",
+      "automerge": "12 ms",
+      "automerge3": "5 ms"
+    },
+    "[B1.3] Prepend N characters (time)": {
+      "yjs": "236 ms",
+      "ywasm": "46 ms",
+      "loro": "130 ms",
+      "automerge": "316 ms",
+      "diamond-types": "93 ms",
+      "automerge3": "6750 ms"
+    },
+    "[B1.3] Prepend N characters (avgUpdateSize)": {
+      "yjs": "27 bytes",
+      "ywasm": "27 bytes",
+      "loro": "108 bytes",
+      "automerge": "120 bytes",
+      "diamond-types": "67 bytes",
+      "automerge3": "120 bytes"
+    },
+    "[B1.3] Prepend N characters (encodeTime)": {
+      "yjs": "1 ms",
+      "ywasm": "0 ms",
+      "loro": "9 ms",
+      "automerge": "9 ms",
+      "diamond-types": "0 ms",
+      "automerge3": "1 ms"
+    },
+    "[B1.3] Prepend N characters (docSize)": {
+      "yjs": "6041 bytes",
+      "ywasm": "6041 bytes",
+      "loro": "12125 bytes",
+      "automerge": "3994 bytes",
+      "diamond-types": "12092 bytes",
+      "automerge3": "3995 bytes"
+    },
+    "[B1.3] Prepend N characters (memUsed)": {
+      "yjs": "393.2 kB",
+      "ywasm": "9.3 kB",
+      "loro": "23.6 kB",
+      "automerge": "8.1 MB",
+      "diamond-types": "0 B",
+      "automerge3": "4.9 MB"
+    },
+    "[B1.3] Prepend N characters (parseTime)": {
+      "yjs": "4 ms",
+      "ywasm": "34 ms",
+      "loro": "48 ms",
+      "automerge": "36 ms",
+      "diamond-types": "47 ms",
+      "automerge3": "24 ms"
+    },
+    "[B1.4] Insert N characters at random positions (time)": {
+      "yjs": "231 ms",
+      "ywasm": "132 ms",
+      "loro": "133 ms",
+      "automerge": "378 ms",
+      "diamond-types": "90 ms",
+      "automerge3": "8144 ms"
+    },
+    "[B1.4] Insert N characters at random positions (avgUpdateSize)": {
+      "yjs": "29 bytes",
+      "ywasm": "29 bytes",
+      "loro": "109 bytes",
+      "automerge": "125 bytes",
+      "diamond-types": "68 bytes",
+      "automerge3": "125 bytes"
+    },
+    "[B1.4] Insert N characters at random positions (encodeTime)": {
+      "yjs": "1 ms",
+      "ywasm": "1 ms",
+      "loro": "29 ms",
+      "automerge": "8 ms",
+      "diamond-types": "0 ms",
+      "automerge3": "3 ms"
+    },
+    "[B1.4] Insert N characters at random positions (docSize)": {
+      "yjs": "29554 bytes",
+      "ywasm": "29554 bytes",
+      "loro": "35401 bytes",
+      "automerge": "24750 bytes",
+      "diamond-types": "20165 bytes",
+      "automerge3": "24755 bytes"
+    },
+    "[B1.4] Insert N characters at random positions (memUsed)": {
+      "yjs": "196.6 kB",
+      "ywasm": "0 B",
+      "loro": "744 B",
+      "automerge": "4.8 MB",
+      "diamond-types": "0 B",
+      "automerge3": "4.7 MB"
+    },
+    "[B1.4] Insert N characters at random positions (parseTime)": {
+      "yjs": "4 ms",
+      "ywasm": "43 ms",
+      "loro": "39 ms",
+      "automerge": "84 ms",
+      "diamond-types": "38 ms",
+      "automerge3": "23 ms"
+    },
+    "[B1.5] Insert N words at random positions (time)": {
+      "yjs": "278 ms",
+      "ywasm": "317 ms",
+      "loro": "135 ms",
+      "automerge": "582 ms",
+      "automerge3": "43766 ms"
+    },
+    "[B1.5] Insert N words at random positions (avgUpdateSize)": {
+      "yjs": "36 bytes",
+      "ywasm": "36 bytes",
+      "loro": "117 bytes",
+      "automerge": "135 bytes",
+      "automerge3": "135 bytes"
+    },
+    "[B1.5] Insert N words at random positions (encodeTime)": {
+      "yjs": "3 ms",
+      "ywasm": "1 ms",
+      "loro": "57 ms",
+      "automerge": "21 ms",
+      "automerge3": "15 ms"
+    },
+    "[B1.5] Insert N words at random positions (docSize)": {
+      "yjs": "87924 bytes",
+      "ywasm": "87924 bytes",
+      "loro": "94524 bytes",
+      "automerge": "96210 bytes",
+      "automerge3": "96210 bytes"
+    },
+    "[B1.5] Insert N words at random positions (memUsed)": {
+      "yjs": "2.4 MB",
+      "ywasm": "592 B",
+      "loro": "936 B",
+      "automerge": "17.9 MB",
+      "automerge3": "11.7 MB"
+    },
+    "[B1.5] Insert N words at random positions (parseTime)": {
+      "yjs": "16 ms",
+      "ywasm": "42 ms",
+      "loro": "38 ms",
+      "automerge": "114 ms",
+      "automerge3": "54 ms"
+    },
+    "[B1.6] Insert string, then delete it (time)": {
+      "yjs": "1 ms",
+      "ywasm": "1 ms",
+      "loro": "2 ms",
+      "automerge": "55 ms",
+      "automerge3": "93 ms"
+    },
+    "[B1.6] Insert string, then delete it (avgUpdateSize)": {
+      "yjs": "6053 bytes",
+      "ywasm": "6053 bytes",
+      "loro": "6217 bytes",
+      "automerge": "6351 bytes",
+      "automerge3": "6351 bytes"
+    },
+    "[B1.6] Insert string, then delete it (encodeTime)": {
+      "yjs": "0 ms",
+      "ywasm": "0 ms",
+      "loro": "0 ms",
+      "automerge": "4 ms",
+      "automerge3": "0 ms"
+    },
+    "[B1.6] Insert string, then delete it (docSize)": {
+      "yjs": "38 bytes",
+      "ywasm": "38 bytes",
+      "loro": "6120 bytes",
+      "automerge": "3999 bytes",
+      "automerge3": "4000 bytes"
+    },
+    "[B1.6] Insert string, then delete it (memUsed)": {
+      "yjs": "196.6 kB",
+      "ywasm": "0 B",
+      "loro": "1.1 kB",
+      "automerge": "0 B",
+      "automerge3": "0 B"
+    },
+    "[B1.6] Insert string, then delete it (parseTime)": {
+      "yjs": "0 ms",
+      "ywasm": "48 ms",
+      "loro": "49 ms",
+      "automerge": "12 ms",
+      "automerge3": "5 ms"
+    },
+    "[B1.7] Insert/Delete strings at random positions (time)": {
+      "yjs": "274 ms",
+      "ywasm": "138 ms",
+      "loro": "154 ms",
+      "automerge": "473 ms",
+      "automerge3": "20735 ms"
+    },
+    "[B1.7] Insert/Delete strings at random positions (avgUpdateSize)": {
+      "yjs": "31 bytes",
+      "ywasm": "31 bytes",
+      "loro": "113 bytes",
+      "automerge": "139 bytes",
+      "automerge3": "139 bytes"
+    },
+    "[B1.7] Insert/Delete strings at random positions (encodeTime)": {
+      "yjs": "3 ms",
+      "ywasm": "0 ms",
+      "loro": "14 ms",
+      "automerge": "19 ms",
+      "automerge3": "8 ms"
+    },
+    "[B1.7] Insert/Delete strings at random positions (docSize)": {
+      "yjs": "28377 bytes",
+      "ywasm": "28377 bytes",
+      "loro": "50836 bytes",
+      "automerge": "59288 bytes",
+      "automerge3": "59294 bytes"
+    },
+    "[B1.7] Insert/Delete strings at random positions (memUsed)": {
+      "yjs": "0 B",
+      "ywasm": "0 B",
+      "loro": "488 B",
+      "automerge": "10.9 MB",
+      "automerge3": "4.9 MB"
+    },
+    "[B1.7] Insert/Delete strings at random positions (parseTime)": {
+      "yjs": "9 ms",
+      "ywasm": "43 ms",
+      "loro": "33 ms",
+      "automerge": "77 ms",
+      "automerge3": "43 ms"
+    },
+    "[B1.8] Append N numbers (time)": {
+      "yjs": "277 ms",
+      "ywasm": "59 ms",
+      "loro": "140 ms",
+      "automerge": "813 ms",
+      "automerge3": "6418 ms"
+    },
+    "[B1.8] Append N numbers (avgUpdateSize)": {
+      "yjs": "32 bytes",
+      "ywasm": "32 bytes",
+      "loro": "114 bytes",
+      "automerge": "129 bytes",
+      "automerge3": "129 bytes"
+    },
+    "[B1.8] Append N numbers (encodeTime)": {
+      "yjs": "0 ms",
+      "ywasm": "0 ms",
+      "loro": "1 ms",
+      "automerge": "7 ms",
+      "automerge3": "2 ms"
+    },
+    "[B1.8] Append N numbers (docSize)": {
+      "yjs": "35634 bytes",
+      "ywasm": "35634 bytes",
+      "loro": "35719 bytes",
+      "automerge": "26992 bytes",
+      "automerge3": "26998 bytes"
+    },
+    "[B1.8] Append N numbers (memUsed)": {
+      "yjs": "196.6 kB",
+      "ywasm": "1.4 kB",
+      "loro": "0 B",
+      "automerge": "8.1 MB",
+      "automerge3": "2 MB"
+    },
+    "[B1.8] Append N numbers (parseTime)": {
+      "yjs": "3 ms",
+      "ywasm": "66 ms",
+      "loro": "41 ms",
+      "automerge": "43 ms",
+      "automerge3": "29 ms"
+    },
+    "[B1.9] Insert Array of N numbers (time)": {
+      "yjs": "4 ms",
+      "ywasm": "3 ms",
+      "loro": "13 ms",
+      "automerge": "66 ms",
+      "automerge3": "133 ms"
+    },
+    "[B1.9] Insert Array of N numbers (avgUpdateSize)": {
+      "yjs": "35657 bytes",
+      "ywasm": "35657 bytes",
+      "loro": "35735 bytes",
+      "automerge": "31207 bytes",
+      "automerge3": "31207 bytes"
+    },
+    "[B1.9] Insert Array of N numbers (encodeTime)": {
+      "yjs": "0 ms",
+      "ywasm": "0 ms",
+      "loro": "1 ms",
+      "automerge": "4 ms",
+      "automerge3": "1 ms"
+    },
+    "[B1.9] Insert Array of N numbers (docSize)": {
+      "yjs": "35657 bytes",
+      "ywasm": "35657 bytes",
+      "loro": "35742 bytes",
+      "automerge": "26958 bytes",
+      "automerge3": "26959 bytes"
+    },
+    "[B1.9] Insert Array of N numbers (memUsed)": {
+      "yjs": "196.6 kB",
+      "ywasm": "66.5 kB",
+      "loro": "49.5 kB",
+      "automerge": "2 MB",
+      "automerge3": "393.2 kB"
+    },
+    "[B1.9] Insert Array of N numbers (parseTime)": {
+      "yjs": "3 ms",
+      "ywasm": "51 ms",
+      "loro": "59 ms",
+      "automerge": "54 ms",
+      "automerge3": "10 ms"
+    },
+    "[B1.10] Prepend N numbers (time)": {
+      "yjs": "241 ms",
+      "ywasm": "47 ms",
+      "loro": "132 ms",
+      "automerge": "636 ms",
+      "automerge3": "6268 ms"
+    },
+    "[B1.10] Prepend N numbers (avgUpdateSize)": {
+      "yjs": "32 bytes",
+      "ywasm": "32 bytes",
+      "loro": "113 bytes",
+      "automerge": "124 bytes",
+      "automerge3": "124 bytes"
+    },
+    "[B1.10] Prepend N numbers (encodeTime)": {
+      "yjs": "2 ms",
+      "ywasm": "2 ms",
+      "loro": "8 ms",
+      "automerge": "7 ms",
+      "automerge3": "2 ms"
+    },
+    "[B1.10] Prepend N numbers (docSize)": {
+      "yjs": "35665 bytes",
+      "ywasm": "35665 bytes",
+      "loro": "41748 bytes",
+      "automerge": "26994 bytes",
+      "automerge3": "27000 bytes"
+    },
+    "[B1.10] Prepend N numbers (memUsed)": {
+      "yjs": "589.8 kB",
+      "ywasm": "568 B",
+      "loro": "872 B",
+      "automerge": "7.7 MB",
+      "automerge3": "4.3 MB"
+    },
+    "[B1.10] Prepend N numbers (parseTime)": {
+      "yjs": "7 ms",
+      "ywasm": "37 ms",
+      "loro": "52 ms",
+      "automerge": "40 ms",
+      "automerge3": "25 ms"
+    },
+    "[B1.11] Insert N numbers at random positions (time)": {
+      "yjs": "221 ms",
+      "ywasm": "156 ms",
+      "loro": "133 ms",
+      "automerge": "554 ms",
+      "automerge3": "7656 ms"
+    },
+    "[B1.11] Insert N numbers at random positions (avgUpdateSize)": {
+      "yjs": "34 bytes",
+      "ywasm": "34 bytes",
+      "loro": "114 bytes",
+      "automerge": "129 bytes",
+      "automerge3": "129 bytes"
+    },
+    "[B1.11] Insert N numbers at random positions (encodeTime)": {
+      "yjs": "1 ms",
+      "ywasm": "2 ms",
+      "loro": "30 ms",
+      "automerge": "9 ms",
+      "automerge3": "3 ms"
+    },
+    "[B1.11] Insert N numbers at random positions (docSize)": {
+      "yjs": "59137 bytes",
+      "ywasm": "59137 bytes",
+      "loro": "65016 bytes",
+      "automerge": "47758 bytes",
+      "automerge3": "47759 bytes"
+    },
+    "[B1.11] Insert N numbers at random positions (memUsed)": {
+      "yjs": "589.8 kB",
+      "ywasm": "27.9 kB",
+      "loro": "0 B",
+      "automerge": "6.8 MB",
+      "automerge3": "2.9 MB"
+    },
+    "[B1.11] Insert N numbers at random positions (parseTime)": {
+      "yjs": "10 ms",
+      "ywasm": "64 ms",
+      "loro": "54 ms",
+      "automerge": "41 ms",
+      "automerge3": "29 ms"
+    },
+    "[B2.1] Concurrently insert string of length N at index 0 (time)": {
+      "yjs": "1 ms",
+      "ywasm": "0 ms",
+      "loro": "1 ms",
+      "automerge": "61 ms",
+      "automerge3": "31 ms"
+    },
+    "[B2.1] Concurrently insert string of length N at index 0 (updateSize)": {
+      "yjs": "6094 bytes",
+      "ywasm": "6094 bytes",
+      "loro": "9276 bytes",
+      "automerge": "9513 bytes",
+      "automerge3": "9513 bytes"
+    },
+    "[B2.1] Concurrently insert string of length N at index 0 (encodeTime)": {
+      "yjs": "0 ms",
+      "ywasm": "0 ms",
+      "loro": "0 ms",
+      "automerge": "6 ms",
+      "automerge3": "0 ms"
+    },
+    "[B2.1] Concurrently insert string of length N at index 0 (docSize)": {
+      "yjs": "12152 bytes",
+      "ywasm": "12152 bytes",
+      "loro": "12248 bytes",
+      "automerge": "8018 bytes",
+      "automerge3": "8019 bytes"
+    },
+    "[B2.1] Concurrently insert string of length N at index 0 (memUsed)": {
+      "yjs": "0 B",
+      "ywasm": "656 B",
+      "loro": "504 B",
+      "automerge": "0 B",
+      "automerge3": "0 B"
+    },
+    "[B2.1] Concurrently insert string of length N at index 0 (parseTime)": {
+      "yjs": "0 ms",
+      "ywasm": "38 ms",
+      "loro": "30 ms",
+      "automerge": "23 ms",
+      "automerge3": "8 ms"
+    },
+    "[B2.2] Concurrently insert N characters at random positions (time)": {
+      "yjs": "35 ms",
+      "ywasm": "179 ms",
+      "loro": "71 ms",
+      "automerge": "238 ms",
+      "diamond-types": "31 ms",
+      "automerge3": "469 ms"
+    },
+    "[B2.2] Concurrently insert N characters at random positions (updateSize)": {
+      "yjs": "33444 bytes",
+      "ywasm": "33444 bytes",
+      "loro": "35554 bytes",
+      "automerge": "27490 bytes",
+      "diamond-types": "20353 bytes",
+      "automerge3": "27490 bytes"
+    },
+    "[B2.2] Concurrently insert N characters at random positions (encodeTime)": {
+      "yjs": "2 ms",
+      "ywasm": "1 ms",
+      "loro": "67 ms",
+      "automerge": "10 ms",
+      "diamond-types": "1 ms",
+      "automerge3": "4 ms"
+    },
+    "[B2.2] Concurrently insert N characters at random positions (docSize)": {
+      "yjs": "66860 bytes",
+      "ywasm": "66852 bytes",
+      "loro": "71858 bytes",
+      "automerge": "50691 bytes",
+      "diamond-types": "40565 bytes",
+      "automerge3": "50691 bytes"
+    },
+    "[B2.2] Concurrently insert N characters at random positions (memUsed)": {
+      "yjs": "2.9 MB",
+      "ywasm": "432 B",
+      "loro": "488 B",
+      "automerge": "2.7 MB",
+      "diamond-types": "0 B",
+      "automerge3": "0 B"
+    },
+    "[B2.2] Concurrently insert N characters at random positions (parseTime)": {
+      "yjs": "15 ms",
+      "ywasm": "90 ms",
+      "loro": "41 ms",
+      "automerge": "30 ms",
+      "diamond-types": "51 ms",
+      "automerge3": "13 ms"
+    },
+    "[B2.3] Concurrently insert N words at random positions (time)": {
+      "yjs": "68 ms",
+      "ywasm": "519 ms",
+      "loro": "98 ms",
+      "automerge": "815 ms",
+      "automerge3": "789 ms"
+    },
+    "[B2.3] Concurrently insert N words at random positions (updateSize)": {
+      "yjs": "88994 bytes",
+      "ywasm": "88994 bytes",
+      "loro": "93132 bytes",
+      "automerge": "122499 bytes",
+      "automerge3": "122499 bytes"
+    },
+    "[B2.3] Concurrently insert N words at random positions (encodeTime)": {
+      "yjs": "5 ms",
+      "ywasm": "3 ms",
+      "loro": "121 ms",
+      "automerge": "35 ms",
+      "automerge3": "27 ms"
+    },
+    "[B2.3] Concurrently insert N words at random positions (docSize)": {
+      "yjs": "178130 bytes",
+      "ywasm": "178130 bytes",
+      "loro": "188458 bytes",
+      "automerge": "185025 bytes",
+      "automerge3": "185026 bytes"
+    },
+    "[B2.3] Concurrently insert N words at random positions (memUsed)": {
+      "yjs": "1.2 MB",
+      "ywasm": "136 B",
+      "loro": "488 B",
+      "automerge": "19.1 MB",
+      "automerge3": "0 B"
+    },
+    "[B2.3] Concurrently insert N words at random positions (parseTime)": {
+      "yjs": "24 ms",
+      "ywasm": "88 ms",
+      "loro": "47 ms",
+      "automerge": "158 ms",
+      "automerge3": "68 ms"
+    },
+    "[B2.4] Concurrently insert & delete (time)": {
+      "yjs": "110 ms",
+      "ywasm": "1372 ms",
+      "loro": "176 ms",
+      "automerge": "1184 ms",
+      "automerge3": "1800 ms"
+    },
+    "[B2.4] Concurrently insert & delete (updateSize)": {
+      "yjs": "139517 bytes",
+      "ywasm": "139517 bytes",
+      "loro": "163564 bytes",
+      "automerge": "298824 bytes",
+      "automerge3": "298824 bytes"
+    },
+    "[B2.4] Concurrently insert & delete (encodeTime)": {
+      "yjs": "9 ms",
+      "ywasm": "4 ms",
+      "loro": "195 ms",
+      "automerge": "58 ms",
+      "automerge3": "44 ms"
+    },
+    "[B2.4] Concurrently insert & delete (docSize)": {
+      "yjs": "279172 bytes",
+      "ywasm": "279172 bytes",
+      "loro": "289590 bytes",
+      "automerge": "293837 bytes",
+      "automerge3": "293838 bytes"
+    },
+    "[B2.4] Concurrently insert & delete (memUsed)": {
+      "yjs": "2.4 MB",
+      "ywasm": "64 B",
+      "loro": "488 B",
+      "automerge": "1.6 MB",
+      "automerge3": "0 B"
+    },
+    "[B2.4] Concurrently insert & delete (parseTime)": {
+      "yjs": "47 ms",
+      "ywasm": "91 ms",
+      "loro": "54 ms",
+      "automerge": "243 ms",
+      "automerge3": "129 ms"
+    },
+    "[B3.1] 20√N clients concurrently set number in Map (time)": {
+      "yjs": "94 ms",
+      "ywasm": "78 ms",
+      "loro": "70 ms",
+      "automerge": "1136 ms",
+      "automerge3": "1519 ms"
+    },
+    "[B3.1] 20√N clients concurrently set number in Map (updateSize)": {
+      "yjs": "49174 bytes",
+      "ywasm": "49169 bytes",
+      "loro": "161636 bytes",
+      "automerge": "295616 bytes",
+      "automerge3": "295616 bytes"
+    },
+    "[B3.1] 20√N clients concurrently set number in Map (encodeTime)": {
+      "yjs": "3 ms",
+      "ywasm": "1 ms",
+      "loro": "3 ms",
+      "automerge": "13 ms",
+      "automerge3": "2 ms"
+    },
+    "[B3.1] 20√N clients concurrently set number in Map (docSize)": {
+      "yjs": "32231 bytes",
+      "ywasm": "32214 bytes",
+      "loro": "21506 bytes",
+      "automerge": "86051 bytes",
+      "automerge3": "86162 bytes"
+    },
+    "[B3.1] 20√N clients concurrently set number in Map (memUsed)": {
+      "yjs": "0 B",
+      "ywasm": "384 B",
+      "loro": "128 B",
+      "automerge": "786.4 kB",
+      "automerge3": "0 B"
+    },
+    "[B3.1] 20√N clients concurrently set number in Map (parseTime)": {
+      "yjs": "16 ms",
+      "ywasm": "71 ms",
+      "loro": "61 ms",
+      "automerge": "10 ms",
+      "automerge3": "10 ms"
+    },
+    "[B3.2] 20√N clients concurrently set Object in Map (time)": {
+      "yjs": "76 ms",
+      "ywasm": "79 ms",
+      "loro": "51 ms",
+      "automerge": "1115 ms",
+      "automerge3": "3241 ms"
+    },
+    "[B3.2] 20√N clients concurrently set Object in Map (updateSize)": {
+      "yjs": "85093 bytes",
+      "ywasm": "85074 bytes",
+      "loro": "200630 bytes",
+      "automerge": "410410 bytes",
+      "automerge3": "410410 bytes"
+    },
+    "[B3.2] 20√N clients concurrently set Object in Map (encodeTime)": {
+      "yjs": "3 ms",
+      "ywasm": "2 ms",
+      "loro": "2 ms",
+      "automerge": "30 ms",
+      "automerge3": "10 ms"
+    },
+    "[B3.2] 20√N clients concurrently set Object in Map (docSize)": {
+      "yjs": "32250 bytes",
+      "ywasm": "32227 bytes",
+      "loro": "40493 bytes",
+      "automerge": "112624 bytes",
+      "automerge3": "112637 bytes"
+    },
+    "[B3.2] 20√N clients concurrently set Object in Map (memUsed)": {
+      "yjs": "2.4 MB",
+      "ywasm": "624 B",
+      "loro": "6.4 kB",
+      "automerge": "5.5 MB",
+      "automerge3": "2.9 MB"
+    },
+    "[B3.2] 20√N clients concurrently set Object in Map (parseTime)": {
+      "yjs": "12 ms",
+      "ywasm": "65 ms",
+      "loro": "55 ms",
+      "automerge": "35 ms",
+      "automerge3": "26 ms"
+    },
+    "[B3.3] 20√N clients concurrently set String in Map (time)": {
+      "yjs": "73 ms",
+      "ywasm": "79 ms",
+      "loro": "89 ms",
+      "automerge": "1285 ms",
+      "automerge3": "2362 ms"
+    },
+    "[B3.3] 20√N clients concurrently set String in Map (updateSize)": {
+      "yjs": "7826219 bytes",
+      "ywasm": "7826243 bytes",
+      "loro": "7940240 bytes",
+      "automerge": "8075760 bytes",
+      "automerge3": "8075760 bytes"
+    },
+    "[B3.3] 20√N clients concurrently set String in Map (encodeTime)": {
+      "yjs": "2 ms",
+      "ywasm": "1 ms",
+      "loro": "38 ms",
+      "automerge": "93 ms",
+      "automerge3": "87 ms"
+    },
+    "[B3.3] 20√N clients concurrently set String in Map (docSize)": {
+      "yjs": "35250 bytes",
+      "ywasm": "36862 bytes",
+      "loro": "7799344 bytes",
+      "automerge": "98000 bytes",
+      "automerge3": "98003 bytes"
+    },
+    "[B3.3] 20√N clients concurrently set String in Map (memUsed)": {
+      "yjs": "786.4 kB",
+      "ywasm": "96 B",
+      "loro": "488 B",
+      "automerge": "7.7 MB",
+      "automerge3": "8.2 MB"
+    },
+    "[B3.3] 20√N clients concurrently set String in Map (parseTime)": {
+      "yjs": "8 ms",
+      "ywasm": "56 ms",
+      "loro": "58 ms",
+      "automerge": "86 ms",
+      "automerge3": "83 ms"
+    },
+    "[B3.4] 20√N clients concurrently insert text in Array (time)": {
+      "yjs": "80 ms",
+      "ywasm": "67 ms",
+      "loro": "192 ms",
+      "automerge": "1972 ms",
+      "automerge3": "3202 ms"
+    },
+    "[B3.4] 20√N clients concurrently insert text in Array (updateSize)": {
+      "yjs": "52741 bytes",
+      "ywasm": "52739 bytes",
+      "loro": "166750 bytes",
+      "automerge": "324690 bytes",
+      "automerge3": "324690 bytes"
+    },
+    "[B3.4] 20√N clients concurrently insert text in Array (encodeTime)": {
+      "yjs": "2 ms",
+      "ywasm": "0 ms",
+      "loro": "7 ms",
+      "automerge": "10 ms",
+      "automerge3": "5 ms"
+    },
+    "[B3.4] 20√N clients concurrently insert text in Array (docSize)": {
+      "yjs": "26586 bytes",
+      "ywasm": "26584 bytes",
+      "loro": "31094 bytes",
+      "automerge": "96440 bytes",
+      "automerge3": "96439 bytes"
+    },
+    "[B3.4] 20√N clients concurrently insert text in Array (memUsed)": {
+      "yjs": "2.2 MB",
+      "ywasm": "12.5 kB",
+      "loro": "49.7 kB",
+      "automerge": "2.8 MB",
+      "automerge3": "3.3 MB"
+    },
+    "[B3.4] 20√N clients concurrently insert text in Array (parseTime)": {
+      "yjs": "5 ms",
+      "ywasm": "54 ms",
+      "loro": "46 ms",
+      "automerge": "19 ms",
+      "automerge3": "21 ms"
+    },
+    "[B3.5] 20√N clients concurrently insert text (time)": {
+      "yjs": "63 ms",
+      "ywasm": "64 ms",
+      "loro": "211 ms",
+      "automerge": "1815 ms",
+      "diamond-types": "23 ms",
+      "automerge3": "3835 ms"
+    },
+    "[B3.5] 20√N clients concurrently insert text (updateSize)": {
+      "yjs": "48114 bytes",
+      "ywasm": "48123 bytes",
+      "loro": "163670 bytes",
+      "automerge": "310340 bytes",
+      "diamond-types": "93985 bytes",
+      "automerge3": "310340 bytes"
+    },
+    "[B3.5] 20√N clients concurrently insert text (encodeTime)": {
+      "yjs": "2 ms",
+      "ywasm": "0 ms",
+      "loro": "7 ms",
+      "automerge": "16 ms",
+      "diamond-types": "1 ms",
+      "automerge3": "4 ms"
+    },
+    "[B3.5] 20√N clients concurrently insert text (docSize)": {
+      "yjs": "24298 bytes",
+      "ywasm": "24300 bytes",
+      "loro": "29429 bytes",
+      "automerge": "90821 bytes",
+      "diamond-types": "37979 bytes",
+      "automerge3": "90757 bytes"
+    },
+    "[B3.5] 20√N clients concurrently insert text (memUsed)": {
+      "yjs": "2 MB",
+      "ywasm": "560 B",
+      "loro": "0 B",
+      "automerge": "2.9 MB",
+      "diamond-types": "0 B",
+      "automerge3": "1.6 MB"
+    },
+    "[B3.5] 20√N clients concurrently insert text (parseTime)": {
+      "yjs": "4 ms",
+      "ywasm": "63 ms",
+      "loro": "69 ms",
+      "automerge": "18 ms",
+      "diamond-types": "59 ms",
+      "automerge3": "15 ms"
+    },
+    "[B4] Apply real-world editing dataset (time)": {
+      "yjs": "4413 ms",
+      "ywasm": "20220 ms",
+      "loro": "2426 ms",
+      "automerge": "8025 ms",
+      "diamond-types": "1367 ms",
+      "automerge3": "37670 ms"
+    },
+    "[B4] Apply real-world editing dataset (encodeTime)": {
+      "yjs": "4 ms",
+      "ywasm": "3 ms",
+      "loro": "63 ms",
+      "automerge": "199 ms",
+      "diamond-types": "2 ms",
+      "automerge3": "29 ms"
+    },
+    "[B4] Apply real-world editing dataset (docSize)": {
+      "yjs": "159929 bytes",
+      "ywasm": "159927 bytes",
+      "loro": "258228 bytes",
+      "automerge": "129171 bytes",
+      "diamond-types": "109004 bytes",
+      "automerge3": "129319 bytes"
+    },
+    "[B4] Apply real-world editing dataset (parseTime)": {
+      "yjs": "13 ms",
+      "ywasm": "15 ms",
+      "loro": "10 ms",
+      "automerge": "1701 ms",
+      "diamond-types": "14 ms",
+      "automerge3": "1055 ms"
+    },
+    "[B4] Apply real-world editing dataset (memUsed)": {
+      "yjs": "2 MB",
+      "ywasm": "0 B",
+      "loro": "0 B",
+      "automerge": "295 MB",
+      "diamond-types": "0 B",
+      "automerge3": "182.6 MB"
+    },
+    "[B4x100] Apply real-world editing dataset 100 times (time)": {
+      "yjs": "696215 ms",
+      "loro": "236701 ms",
+      "diamond-types": "147714 ms"
+    },
+    "[B4x100] Apply real-world editing dataset 100 times (encodeTime)": {
+      "yjs": "553 ms",
+      "loro": "12059 ms",
+      "diamond-types": "160 ms"
+    },
+    "[B4x100] Apply real-world editing dataset 100 times (docSize)": {
+      "yjs": "15989245 bytes",
+      "loro": "25805795 bytes",
+      "diamond-types": "10807135 bytes"
+    },
+    "[B4x100] Apply real-world editing dataset 100 times (parseTime)": {
+      "yjs": "2443 ms",
+      "loro": "1069 ms",
+      "diamond-types": "1376 ms"
+    },
+    "[B4x100] Apply real-world editing dataset 100 times (memUsed)": {
+      "yjs": "326.9 MB",
+      "loro": "0 B",
+      "diamond-types": "0 B"
+    }
+  },
+  "7000": {
+    "Version": {
+      "automerge3": "3.2.1"
+    },
+    "Bundle size": {
+      "automerge3": "2719678 bytes"
+    },
+    "Bundle size (gzipped)": {
+      "automerge3": "906902 bytes"
+    }
+  },
+  "10000": {
+    "Version": {
+      "automerge3": "3.2.1"
+    },
+    "Bundle size": {
+      "automerge3": "2719678 bytes"
+    },
+    "Bundle size (gzipped)": {
+      "automerge3": "906902 bytes"
+    }
+  }
+}
